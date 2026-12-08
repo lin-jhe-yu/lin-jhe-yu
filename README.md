@@ -86,7 +86,7 @@ Experienced data professional passionate about turning data into insights that d
 </details>
 
 <details open>
-<summary><b>Natural Language Processing & LLMs</b></summary>
+<summary><b>Natural Language Processing</b></summary>
 
 - **[Reviews to Risk: Modeling Business Closure and Neighborhood Ecosystems](https://github.com/lin-jhe-yu/Reviews_to_Risk_Modeling_Business_Closure_and_Neighborhood_Ecosystems)**  
   PySpark pipelines + transformer NLP → Processed 52M+ reviews, predicted closures (AUC ~0.97), actionable neighborhood & operational insights.
@@ -102,11 +102,14 @@ Experienced data professional passionate about turning data into insights that d
 <details open>
 <summary><b>Computer Vision</b></summary>
 
-- **[SignBridge: ASL Landmark Recognition](https://github.com/arenmizuno/SignBridge)**
+- **[SignBridge: ASL Landmark Recognition](https://github.com/arenmizuno/SignBridge)**<br>
   MediaPipe + Transformer V3 → Extracted 118 multi-modal landmarks, built 708-feature sequences, achieved 88.9% Top-5 test accuracy for 250 ASL classes.
 
 - **[Visual Document Understanding: Hierarchical Table Extraction & Business Insights](https://github.com/RyanChenJung/Hierarchical_Table_PDF_Extraction/blob/main)**
   UniTable + SPARTAN + Florence-2 → Benchmarked 5 model architectures on FinTabNet financial tables, SPARTAN's 0.5391 Pipeline TEDS and 0.70 F1 outperformed GPT-4o-mini (0.5109) and LlamaParse (0.5120), shipped as TableSight deployment dashboard.
+
+- **[Detecting Synthetic Facial Images](https://github.com/lin-jhe-yu/Detecting-Synthetic-Facial-Images)**  
+  Built lightweight ML models (SVM & XGBoost) using facial embeddings to detect real vs AI-generated faces. Reduced embedding dimensions by ~72% while maintaining strong performance (>75% accuracy). Demonstrated that scalable authenticity screening is achievable without heavy neural networks.
   
 </details>
 
@@ -118,9 +121,6 @@ Experienced data professional passionate about turning data into insights that d
 
 - **[Azure VM Time Series Forecasting & Cloud Optimization](https://github.com/lin-jhe-yu/Azure-Virtual-Machine-Time-Series-Forecasting-Cloud-Optimization)**  
   Built SARIMAX model on Azure VM telemetry to forecast CPU usage (>50% error reduction vs. baseline); supports proactive scaling, zombie detection, and up to 80% cost savings with interactive Streamlit dashboard.
-
-- **[Detecting Synthetic Facial Images](https://github.com/lin-jhe-yu/Detecting-Synthetic-Facial-Images)**  
-  Built lightweight ML models (SVM & XGBoost) using facial embeddings to detect real vs AI-generated faces. Reduced embedding dimensions by ~72% while maintaining strong performance (>75% accuracy). Demonstrated that scalable authenticity screening is achievable without heavy neural networks.
 
 </details>
 

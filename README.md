@@ -70,18 +70,19 @@ Experienced data professional passionate about turning data into insights that d
 ---
 
 ### Projects by Technical Stack
-<details open>
-<summary><b>AI & Computer Vision</b></summary>
 
-- **[SignBridge: ASL Landmark Recognition](https://github.com/arenmizuno/SignBridge)**
-  MediaPipe + Transformer V3 → Extracted 118 multi-modal landmarks, built 708-feature sequences, achieved 88.9% Top-5 test accuracy for 250 ASL classes.
+<details open>
+<summary><b>Agentic AI & LLM Systems</b></summary>
+
+- **[Voice Aisle Agent: Voice-to-Voice Multi-Agent Shopping Assistant](https://github.com/lin-jhe-yu/voice-aisle-agent)**
+  LangGraph + MCP (rag.search / web.search) + Whisper + Piper + bge-small/FAISS + Gemini → Built a router–planner–retriever–critic agent over a 3,765-product catalog with grounded citations and a step-by-step trace UI; evaluated with ProofAgent (7.06/10 mean across 15 scenarios, incl. adversarial cases).
+  
+- **[AI-Washing Radar: Scalable Analysis of AI Claims in SEC Filings](https://github.com/lin-jhe-yu/ai-washing-radar)**
+  Spark on GKE + Gemini teacher / EmbeddingGemma student classifier + DuckDB + MongoDB Atlas + Claude MCP → Parsed 33.9K 10-Ks and 328K 8-Ks (~100 GB) into 145K AI-related sentences, built a company-year "claim gap" score against XBRL financials, and ran a pre-registered test on 8-K Item 4.02 events (null result, OR 1.05, 95% CI 0.96–1.15); served a read-only Q&A layer that answered 23/25 fixed questions correctly.
 
 - **[RAG Pipeline over AI Research Papers](https://github.com/RyanChenJung/Rag-Pipeline-Over-AI-Research-Paper/tree/main)**
   Marker/MinerU + BGE embeddings + Hybrid BM25/Dense retrieval → Built a citation-grounded QA system over 75 ArXiv papers, achieved 0.982 Hit Rate@3 and 0.792 Faithfulness across a 496-query benchmark.
 
-- **[Visual Document Understanding: Hierarchical Table Extraction & Business Insights](https://github.com/RyanChenJung/Hierarchical_Table_PDF_Extraction/blob/main)**
-  UniTable + SPARTAN + Florence-2 → Benchmarked 5 model architectures on FinTabNet financial tables, SPARTAN's 0.5391 Pipeline TEDS and 0.70 F1 outperformed GPT-4o-mini (0.5109) and LlamaParse (0.5120), shipped as TableSight deployment dashboard.
-  
 </details>
 
 <details open>
@@ -96,6 +97,17 @@ Experienced data professional passionate about turning data into insights that d
 - **[Enhanced Hybrid News Recommendation System](https://github.com/lin-jhe-yu/News-Recommendation-System-with-Agentic-Inspired-Ranking)**  
   Built hybrid news recommender using embeddings, FAISS similarity search, ALS, and XGBoost ranking (AUC ≈ 0.89, Average Precision ≈ 0.73); implemented agentic-inspired future-reward ranking to optimize long-term engagement, improving top-10 NDCG by 7.9%.
 
+</details>
+
+<details open>
+<summary><b>Computer Vision</b></summary>
+
+- **[SignBridge: ASL Landmark Recognition](https://github.com/arenmizuno/SignBridge)**
+  MediaPipe + Transformer V3 → Extracted 118 multi-modal landmarks, built 708-feature sequences, achieved 88.9% Top-5 test accuracy for 250 ASL classes.
+
+- **[Visual Document Understanding: Hierarchical Table Extraction & Business Insights](https://github.com/RyanChenJung/Hierarchical_Table_PDF_Extraction/blob/main)**
+  UniTable + SPARTAN + Florence-2 → Benchmarked 5 model architectures on FinTabNet financial tables, SPARTAN's 0.5391 Pipeline TEDS and 0.70 F1 outperformed GPT-4o-mini (0.5109) and LlamaParse (0.5120), shipped as TableSight deployment dashboard.
+  
 </details>
 
 <details>

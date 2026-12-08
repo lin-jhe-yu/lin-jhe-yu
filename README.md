@@ -74,13 +74,13 @@ Experienced data professional passionate about turning data into insights that d
 <details open>
 <summary><b>Agentic AI & LLM Systems</b></summary>
 
-- **[Voice Aisle Agent: Voice-to-Voice Multi-Agent Shopping Assistant](https://github.com/lin-jhe-yu/voice-aisle-agent)**
+- **[Voice Aisle Agent: Voice-to-Voice Multi-Agent Shopping Assistant](https://github.com/lin-jhe-yu/voice-aisle-agent)**<br>
   LangGraph + MCP (rag.search / web.search) + Whisper + Piper + bge-small/FAISS + Gemini → Built a router–planner–retriever–critic agent over a 3,765-product catalog with grounded citations and a step-by-step trace UI; evaluated with ProofAgent (7.06/10 mean across 15 scenarios, incl. adversarial cases).
   
-- **[AI-Washing Radar: Scalable Analysis of AI Claims in SEC Filings](https://github.com/lin-jhe-yu/ai-washing-radar)**
+- **[AI-Washing Radar: Scalable Analysis of AI Claims in SEC Filings](https://github.com/lin-jhe-yu/ai-washing-radar)**<br>
   Spark on GKE + Gemini teacher / EmbeddingGemma student classifier + DuckDB + MongoDB Atlas + Claude MCP → Parsed 33.9K 10-Ks and 328K 8-Ks (~100 GB) into 145K AI-related sentences, built a company-year "claim gap" score against XBRL financials, and ran a pre-registered test on 8-K Item 4.02 events (null result, OR 1.05, 95% CI 0.96–1.15); served a read-only Q&A layer that answered 23/25 fixed questions correctly.
 
-- **[RAG Pipeline over AI Research Papers](https://github.com/RyanChenJung/Rag-Pipeline-Over-AI-Research-Paper/tree/main)**
+- **[RAG Pipeline over AI Research Papers](https://github.com/RyanChenJung/Rag-Pipeline-Over-AI-Research-Paper/tree/main)**<br>
   Marker/MinerU + BGE embeddings + Hybrid BM25/Dense retrieval → Built a citation-grounded QA system over 75 ArXiv papers, achieved 0.982 Hit Rate@3 and 0.792 Faithfulness across a 496-query benchmark.
 
 </details>
@@ -88,13 +88,13 @@ Experienced data professional passionate about turning data into insights that d
 <details open>
 <summary><b>Natural Language Processing</b></summary>
 
-- **[Reviews to Risk: Modeling Business Closure and Neighborhood Ecosystems](https://github.com/lin-jhe-yu/Reviews_to_Risk_Modeling_Business_Closure_and_Neighborhood_Ecosystems)**  
+- **[Reviews to Risk: Modeling Business Closure and Neighborhood Ecosystems](https://github.com/lin-jhe-yu/Reviews_to_Risk_Modeling_Business_Closure_and_Neighborhood_Ecosystems)**<br>
   PySpark pipelines + transformer NLP → Processed 52M+ reviews, predicted closures (AUC ~0.97), actionable neighborhood & operational insights.
 
-- **[AI Industry Impact: News Trend Analysis](https://github.com/lin-jhe-yu/Industry-Impact-of-AI-Insights-from-Large-Scale-News-Analysis)**  
+- **[AI Industry Impact: News Trend Analysis](https://github.com/lin-jhe-yu/Industry-Impact-of-AI-Insights-from-Large-Scale-News-Analysis)**<br>
   Fine-tuned DistilBERT (95% accuracy), BERTopic + spaCy NER → Extracted 100+ topics and key entities, automated labeling with LLM APIs.
 
-- **[Enhanced Hybrid News Recommendation System](https://github.com/lin-jhe-yu/News-Recommendation-System-with-Agentic-Inspired-Ranking)**  
+- **[Enhanced Hybrid News Recommendation System](https://github.com/lin-jhe-yu/News-Recommendation-System-with-Agentic-Inspired-Ranking)**<br>
   Built hybrid news recommender using embeddings, FAISS similarity search, ALS, and XGBoost ranking (AUC ≈ 0.89, Average Precision ≈ 0.73); implemented agentic-inspired future-reward ranking to optimize long-term engagement, improving top-10 NDCG by 7.9%.
 
 </details>
@@ -105,10 +105,10 @@ Experienced data professional passionate about turning data into insights that d
 - **[SignBridge: ASL Landmark Recognition](https://github.com/arenmizuno/SignBridge)**<br>
   MediaPipe + Transformer V3 → Extracted 118 multi-modal landmarks, built 708-feature sequences, achieved 88.9% Top-5 test accuracy for 250 ASL classes.
 
-- **[Visual Document Understanding: Hierarchical Table Extraction & Business Insights](https://github.com/RyanChenJung/Hierarchical_Table_PDF_Extraction/blob/main)**
+- **[Visual Document Understanding: Hierarchical Table Extraction & Business Insights](https://github.com/RyanChenJung/Hierarchical_Table_PDF_Extraction/blob/main)**<br>
   UniTable + SPARTAN + Florence-2 → Benchmarked 5 model architectures on FinTabNet financial tables, SPARTAN's 0.5391 Pipeline TEDS and 0.70 F1 outperformed GPT-4o-mini (0.5109) and LlamaParse (0.5120), shipped as TableSight deployment dashboard.
 
-- **[Detecting Synthetic Facial Images](https://github.com/lin-jhe-yu/Detecting-Synthetic-Facial-Images)**  
+- **[Detecting Synthetic Facial Images](https://github.com/lin-jhe-yu/Detecting-Synthetic-Facial-Images)**<br>
   Built lightweight ML models (SVM & XGBoost) using facial embeddings to detect real vs AI-generated faces. Reduced embedding dimensions by ~72% while maintaining strong performance (>75% accuracy). Demonstrated that scalable authenticity screening is achievable without heavy neural networks.
   
 </details>
@@ -116,10 +116,10 @@ Experienced data professional passionate about turning data into insights that d
 <details>
 <summary><b>Machine Learning & Time Series</b></summary>
 
-- **[TelConnect Customer Churn Prediction & Retention Optimization](https://github.com/lin-jhe-yu/Telconnect-Customer-Churn-Analysis)**  
+- **[TelConnect Customer Churn Prediction & Retention Optimization](https://github.com/lin-jhe-yu/Telconnect-Customer-Churn-Analysis)**<br>
   XGBoost + SHAP + profit optimization → Built end-to-end churn pipeline for 7K+ customers, identified key drivers (contract type, tenure), and optimized intervention thresholds; improved net profit by 18% and revenue recovery by $98K through proactive retention strategy.
 
-- **[Azure VM Time Series Forecasting & Cloud Optimization](https://github.com/lin-jhe-yu/Azure-Virtual-Machine-Time-Series-Forecasting-Cloud-Optimization)**  
+- **[Azure VM Time Series Forecasting & Cloud Optimization](https://github.com/lin-jhe-yu/Azure-Virtual-Machine-Time-Series-Forecasting-Cloud-Optimization)**<br>
   Built SARIMAX model on Azure VM telemetry to forecast CPU usage (>50% error reduction vs. baseline); supports proactive scaling, zombie detection, and up to 80% cost savings with interactive Streamlit dashboard.
 
 </details>
@@ -127,10 +127,10 @@ Experienced data professional passionate about turning data into insights that d
 <details>
 <summary><b>Statistical Analysis & Simulation</b></summary>
 
-- **[Best Lineup for White Sox Baseball Team](https://github.com/lin-jhe-yu/lin-jhe-yu-Best-Lineup-for-the-White-Sox-Baseball-Team)**  
+- **[Best Lineup for White Sox Baseball Team](https://github.com/lin-jhe-yu/lin-jhe-yu-Best-Lineup-for-the-White-Sox-Baseball-Team)**<br>
   Led a team of four to design simulation algorithms optimizing baseball lineups → Improved projected team performance by 1.32 wins per season.
 
-- **[Student Attitudes Toward Cosmetic Surgery](https://github.com/lin-jhe-yu/lin-jhe-yu--Understanding-attitudes-towards-cosmetic-surgery-among-tertiary-students-in-Macao)**  
+- **[Student Attitudes Toward Cosmetic Surgery](https://github.com/lin-jhe-yu/lin-jhe-yu--Understanding-attitudes-towards-cosmetic-surgery-among-tertiary-students-in-Macao)**<br>
   Led a team of four to conduct hypothesis testing → Revealed strong positive correlations between cosmetic surgery acceptance, consideration, and body surveillance/body shame.
 
 </details>
